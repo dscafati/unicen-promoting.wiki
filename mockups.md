@@ -1,7 +1,10 @@
 # Main Window
 
 ## Indicators View
-![](https://k60.kn3.net/9/F/F/5/A/D/B44.png)
+![](https://k60.kn3.net/3/C/9/2/4/6/499.png)
 
 ## MCDM View
-![](https://k60.kn3.net/7/5/B/E/D/9/298.png)
+![](https://k60.kn3.net/C/1/A/1/B/9/265.png)
+
+## About View
+![](https://k60.kn3.net/E/6/9/1/C/4/83B.png)
