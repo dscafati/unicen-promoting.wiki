@@ -4,7 +4,7 @@
 ![](https://k60.kn3.net/C/1/A/1/B/9/265.png)
 
 ## MCDM View
-![](https://k60.kn3.net/E/6/9/1/C/4/83B.png)
+![](https://k60.kn3.net/A/5/E/6/5/3/DE9.png)
 
 Ver Pagina 11: http://www.thecourse.us/5/library/AHP/AHP_Tutorial.pdf
 
