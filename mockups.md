@@ -6,5 +6,9 @@
 ## MCDM View
 ![](https://k60.kn3.net/E/6/9/1/C/4/83B.png)
 
+Ver Pagina 11: http://www.thecourse.us/5/library/AHP/AHP_Tutorial.pdf
+
+La ayuda podria mostrar algo asi, o el pdf mismo
+
 ## About View
 ![](https://k60.kn3.net/3/C/9/2/4/6/499.png)
